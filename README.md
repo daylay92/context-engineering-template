@@ -234,7 +234,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Learn More
 
-Read the full article explaining the methodology: [Context Engineering: How 90+ Markdown Files Transformed My AI Workflow](./article/ARTICLE.md)
+Read the full article explaining the methodology: [Context Engineering: Designing AI Systems That Actually Understand Your Codebase](https://dev.to/daylay92/context-engineering-designing-ai-systems-that-actually-understand-your-codebase-28bf)
 
 ## Acknowledgments
 
