@@ -1,0 +1,101 @@
+# [Project Name] - Cursor Rules
+
+> Read this file completely before any task. Optimized for quick comprehension.
+
+## Project Identity
+
+<!-- CUSTOMIZE: Replace with your project description -->
+**[Project Name]** is a [brief description of what your project does].
+
+**Mission**: [One-line mission statement]
+
+## Tech Stack
+
+<!-- CUSTOMIZE: Replace with your actual tech stack -->
+| Layer | Technology | Version |
+|-------|------------|---------|
+| Backend | [Framework] | [Version] |
+| Frontend | [Framework] | [Version] |
+| Database | [Database] | [Version] |
+| Language | [Language] | [Version] |
+
+## Context Loading
+
+### Before ANY Task
+1. Read `@docs/PROGRESS.md` - Check project status
+2. Identify the domain(s) involved
+3. Load appropriate context files:
+
+| Task Type | Load These Files |
+|-----------|------------------|
+| Quick lookup | `@docs/quickref/{DOMAIN}.qr.md` |
+| Simple CRUD | `@docs/quickref/{DOMAIN}.qr.md` + `@docs/patterns/API.md` |
+| Complex feature | `@docs/domains/{DOMAIN}.md` + `@docs/patterns/API.md` |
+| State machine | `@docs/domains/{DOMAIN}.md` (required!) |
+| Database work | `@docs/patterns/DATABASE.md` + quickref |
+| Writing tests | `@docs/patterns/TESTING.md` + quickref |
+
+### Domain Files
+
+| Domain | Quick Ref | Full Context |
+|--------|-----------|--------------|
+| Example | `@docs/quickref/EXAMPLE.qr.md` | `@docs/domains/EXAMPLE.md` |
+| [Add your domains] | | |
+
+## Critical Conventions
+
+### Naming
+| Item | Convention | Example |
+|------|------------|---------|
+| Files | kebab-case | `user-service.ts` |
+| Components | PascalCase | `UserCard.tsx` |
+| Functions | camelCase | `calculateTotal()` |
+| Constants | SCREAMING_SNAKE | `MAX_RETRIES` |
+
+### File Patterns
+```
+*.service.ts      - Business logic
+*.controller.ts   - HTTP handlers
+*.entity.ts       - Database models
+*.dto.ts          - Data transfer objects
+*.spec.ts         - Test files
+```
+
+## Quality Requirements
+
+Before completing any task:
+```
+[ ] Type check passes
+[ ] Lint passes
+[ ] Tests pass
+[ ] New code has tests
+[ ] Build succeeds
+```
+
+## Anti-Patterns
+
+```typescript
+// DON'T: Use any
+const data: any = response;
+
+// DON'T: Skip error handling
+const result = await riskyOperation();
+
+// DON'T: Hardcode config
+const apiUrl = 'https://api.example.com';
+
+// DON'T: Mutate parameters
+function process(items) { items.push(x); }
+```
+
+## Getting Help
+
+| Need | Location |
+|------|----------|
+| Project status | `@docs/PROGRESS.md` |
+| Task breakdown | `@docs/tasks/TASK_INDEX.md` |
+| Navigation | `@docs/CONTEXT_INDEX.md` |
+| Decisions | `@docs/decisions/*.md` |
+
+---
+*This file mirrors CLAUDE.md for Cursor IDE compatibility*
